@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omnipursuer"
+version = "0.1.0"
+description = "OmniPursuer: one network for multi-exit pursuit-evasion on graphs with 1 to 10 pursuers"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "torch"]
+
+[tool.setuptools]
+packages = ["pursuit_env", "pursuit_env.algorithms", "epg", "pursuit_net"]
